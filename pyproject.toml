@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "flagistry"
+version = "0.1.0"
+description = "A/B testing toolkit: stable user assignment, sample ratio mismatch checks and sequential statistics that are safe to check any time. Free Python library and CLI, no dependencies."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["ab-testing", "experimentation", "feature-flags", "statistics", "sequential-testing", "sxo", "ab-test-calculator", "python", "cli"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/PRATKIG/flagistry"
+
+[project.scripts]
+flagistry = "flagistry.cli:main"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
